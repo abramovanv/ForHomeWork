@@ -1,0 +1,1 @@
+select name, surname from public."PERSONS" where city_of_living = 'MOSCOW'
